@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* 🔒 FIX: Prevent horizontal scrolling on mobile */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* 🔒 Required for React + Framer Motion */
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+@layer base {
+  :root {
+    /* Core palette - Earthy, industrial, eco-friendly */
+    --background: 45 20% 97%;
+    --foreground: 150 10% 15%;
+
+    --card: 45 25% 95%;
+    --card-foreground: 150 10% 15%;
+
+    --popover: 45 20% 97%;
+    --popover-foreground: 150 10% 15%;
+
+    /* Primary - Deep forest green */
+    --primary: 158 35% 25%;
+    --primary-foreground: 45 30% 96%;
+
+    /* Secondary - Warm canvas/kraft */
+    --secondary: 35 30% 88%;
+    --secondary-foreground: 150 10% 20%;
+
+    /* Muted - Soft linen */
+    --muted: 40 20% 92%;
+    --muted-foreground: 150 8% 45%;
+
+    /* Accent - Terracotta/rust */
+    --accent: 25 50% 55%;
+    --accent-foreground: 45 30% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 15% 85%;
+    --input: 40 15% 85%;
+    --ring: 158 35% 25%;
+
+    --radius: 0.5rem;
+
+    /* Brand colors */
+    --forest: 158 35% 25%;
+    --forest-light: 158 25% 35%;
+    --sage: 145 20% 45%;
+    --canvas: 35 30% 88%;
+    --kraft: 30 25% 75%;
+    --linen: 40 20% 92%;
+    --terracotta: 25 50% 55%;
+    --charcoal: 150 10% 20%;
+    --cream: 45 30% 96%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(158 35% 25%) 0%, hsl(145 20% 35%) 100%);
+    --gradient-eco: linear-gradient(180deg, hsl(45 20% 97%) 0%, hsl(40 20% 92%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(45 25% 95%) 0%, hsl(40 20% 90%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(150 10% 15% / 0.08);
+    --shadow-medium: 0 8px 30px -8px hsl(150 10% 15% / 0.12);
+    --shadow-elevated: 0 20px 50px -15px hsl(150 10% 15% / 0.15);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-eco {
+    background: var(--gradient-eco);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.2);
+    color: hsl(var(--primary));
+  }
+}
+
+/* Show hover-only overlay on hover-capable devices */
+@media (hover: hover) {
+  .hover-overlay {
+    opacity: 0;
+  }
+
+  .group:hover .hover-overlay {
+    opacity: 1;
+  }
+}
+
