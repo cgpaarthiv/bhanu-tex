@@ -1,5 +1,7 @@
 # Bhanu Tex — Website
 
+🔗 **Live site: [bhanutex.com](https://bhanutex.com/)**
+
 Marketing website for **Bhanu Tex**, a wholesale manufacturer of sustainable textile bags (organic cotton, recycled cotton, hemp, jute and non-woven fabric) with custom branding for B2B clients worldwide.
 
 The site showcases the company's story, product range and manufacturing capability, and lets prospective buyers send inquiries directly from the browser.
