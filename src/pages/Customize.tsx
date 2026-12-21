@@ -35,6 +35,9 @@ import drawstring4 from "@/assets/gallery/drawstring-4.jpg";
 import drawstring5 from "@/assets/gallery/drawstring-5.jpg";
 import drawstring6 from "@/assets/gallery/drawstring-6.jpg";
 import drawstring7 from "@/assets/gallery/drawstring-7.jpg";
+import drawstringBlueRose from "@/assets/gallery/drawstring-blue-rose.webp";
+import drawstringButterfly from "@/assets/gallery/drawstring-butterfly.webp";
+import drawstringLotusSling from "@/assets/gallery/drawstring-lotus-sling.webp";
 
 
 /* Jute */
@@ -42,6 +45,12 @@ import juteAlukkasTrio from "@/assets/gallery/jute-alukkas-trio.jpg";
 import juteAlukkasMaroon from "@/assets/gallery/jute-alukkas-maroon.jpg";
 import juteAlukkasGold from "@/assets/gallery/jute-alukkas-gold.jpg";
 import juteAlukkasSide from "@/assets/gallery/jute-alukkas-side.jpg";
+import juteTealZip from "@/assets/gallery/jute-teal-zip.jpg";
+import juteMustardZip from "@/assets/gallery/jute-mustard-zip.jpg";
+import jutePlumZip from "@/assets/gallery/jute-plum-zip.jpg";
+import juteNaturalNavy from "@/assets/gallery/jute-natural-navy.jpg";
+import jutePurpleLotus from "@/assets/gallery/jute-purple-lotus.webp";
+import juteNaturalZip from "@/assets/gallery/jute-natural-zip.webp";
 
 /* =======================
    GALLERY ARRAYS
@@ -67,6 +76,9 @@ const drawstringGalleryImages = [
   { src: drawstring5, title: "Premium Cotton Drawstring" },
   { src: drawstring6, title: "Bulk Promotion Bag" },
   { src: drawstring7, title: "Bulk Promotion" },
+  { src: drawstringBlueRose, title: "Blue Rose Zipper Tote" },
+  { src: drawstringButterfly, title: "Butterfly Print Tote" },
+  { src: drawstringLotusSling, title: "Lotus Print Sling Bag" },
 
 ];
 
@@ -75,6 +87,12 @@ const juteGalleryImages = [
   { src: juteAlukkasMaroon, title: "Compact Gift Bag" },
   { src: juteAlukkasGold, title: "Gold Print Edition" },
   { src: juteAlukkasSide, title: "Structured Design" },
+  { src: juteTealZip, title: "Teal Zipper Tote" },
+  { src: juteMustardZip, title: "Mustard Zipper Tote" },
+  { src: jutePlumZip, title: "Plum Zipper Tote" },
+  { src: juteNaturalNavy, title: "Custom Logo Jute" },
+  { src: jutePurpleLotus, title: "Purple Lotus Print Jute" },
+  { src: juteNaturalZip, title: "Natural Zipper Jute" },
 ];
 
 /* =======================
